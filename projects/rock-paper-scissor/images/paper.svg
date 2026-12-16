@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <ellipse cx="50" cy="90" rx="28" ry="4" fill="#000" opacity="0.08"/>
+  <path d="M24 10 H64 L78 24 V86 H24 Z" fill="#ffffff" stroke="#9aa3b2" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M64 10 V24 H78" fill="#e8ecf2" stroke="#9aa3b2" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="33" y1="36" x2="69" y2="36" stroke="#b9c6dc" stroke-width="3" stroke-linecap="round"/>
+  <line x1="33" y1="47" x2="69" y2="47" stroke="#b9c6dc" stroke-width="3" stroke-linecap="round"/>
+  <line x1="33" y1="58" x2="69" y2="58" stroke="#b9c6dc" stroke-width="3" stroke-linecap="round"/>
+  <line x1="33" y1="69" x2="56" y2="69" stroke="#b9c6dc" stroke-width="3" stroke-linecap="round"/>
+</svg>

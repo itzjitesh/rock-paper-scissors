@@ -1,12 +1,12 @@
-const str = "Aba baba";
-remov
+let str = "Nurses run";
+str = str.toLowerCase().replace(/ /g,"");
 
 function checkPalindrome(str) {
-    let reveresedStr = "";
+    let reversedStr = "";
     for (let i = 0; i < str.length; i++) {
-        reveresedStr = str[i] + reveresedStr;
+        reversedStr = str[i] + reversedStr;
     }
-    if (str.toLowerCase() === reveresedStr.toLowerCase()){
+    if (str === reversedStr){
         return `${str} is a palindrome.`;
     } else {
         return `${str} is not a palindrome.`;
